@@ -1,5 +1,5 @@
 <h1 align="center">Merhaba, ben Furkan 👋</h1>
-<p align="center"><b>Flutter & Python geliştirici</b> · mobil uygulamalar, web siteleri ve backend servisleri</p>
+<p align="center"><b>Flutter geliştirici</b> · mobil uygulamalar, web siteleri ve masaüstü programlar</p>
 
 <p align="center">
   <a href="https://sayfaplan.com"><img src="https://img.shields.io/badge/SayfaPlan-sayfaplan.com-E8613C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="SayfaPlan"></a>
